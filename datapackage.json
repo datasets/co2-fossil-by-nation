@@ -19,8 +19,8 @@
   "views": [
     {
       "name": "top-emitters",
-      "title": "CO₂ Emissions: Top 10 Countries (1950–2020)",
-      "description": "Fossil fuel and cement CO₂ emissions for the ten highest cumulative emitters since 1950. The US led through the 20th century; China overtook it around 2005 and now emits roughly twice as much annually. USSR figures end in 1991 and are continued by Russia.",
+      "title": "Carbon Emissions: Selected Major Emitters (1950–2020)",
+      "description": "Fossil fuel and cement carbon emissions for selected major historical emitters. Values are megatonnes of carbon; country series retain the historical labels used in the published snapshot.",
       "resources": ["top-emitters"],
       "specType": "plot",
       "spec": {
@@ -28,7 +28,7 @@
         "marginLeft": 65,
         "marginRight": 20,
         "x": { "label": "Year", "tickFormat": ".0f" },
-        "y": { "label": "CO₂ Emissions (Mt)", "grid": true },
+        "y": { "label": "Carbon emissions (Mt C)", "grid": true },
         "color": { "legend": true },
         "marks": [
           {
@@ -66,14 +66,14 @@
     {
       "name": "top-emitters",
       "path": "data/top-emitters.csv",
-      "description": "CO₂ emissions (fossil fuel and cement) for the ten highest cumulative emitters since 1950, with annual totals in megatonnes. Derived from the main fossil-fuel-co2-emissions-by-nation dataset.",
+      "description": "Fossil fuel and cement carbon emissions for selected major historical emitters since 1950, in megatonnes of carbon (Mt C). Derived from the main dataset by dividing thousand metric tons of carbon by 1,000.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
         "fields": [
           { "name": "country", "type": "string", "description": "Name of the country" },
           { "name": "year", "type": "year", "description": "Calendar year of observation" },
-          { "name": "total_mt", "type": "number", "description": "CO₂ emissions in megatonnes" }
+          { "name": "total_mt", "type": "number", "description": "Carbon emissions in megatonnes of carbon (Mt C)" }
         ]
       }
     },
@@ -95,7 +95,7 @@
           },
           {
             "name": "Total",
-            "description": "Total carbon emissions from fossil fuel consumption and cement production (million metric tons of C)",
+            "description": "Total carbon emissions from fossil fuel consumption and cement production (thousand metric tons of C)",
             "type": "integer"
           },
           {
