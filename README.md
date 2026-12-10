@@ -6,7 +6,9 @@ Per Country CO2 Emissions from fossil-fuels annually since 1751 till 2020.
 
 Main-table totals and fuel components are thousand metric tons of carbon (ktC), per-capita figures are metric tons of carbon, and the chart uses megatonnes of carbon (Mt C). These are carbon units, not the mass of CO₂; multiply carbon mass by 44/12 to obtain CO₂ mass.
 
-Data remain through 2020. A newer CDIAC-FF release reaches 2022, but updating this snapshot requires a reviewed country crosswalk and a retention policy for changed territorial coverage.
+This is a frozen snapshot of the existing data through 2020, retained on 10 December 2026. A newer CDIAC-FF release reaches 2022, but updating this snapshot requires a reviewed country crosswalk and a retention policy for changed territorial coverage.
+
+The legacy chart table includes zero-filled years when a historical country label has no observation in the main table. Those entries are not measured zero emissions; use the main table for historical coverage.
 
 Data comes from the [Carbon Dioxide Information Analysis Center (CDIAC at AppState)][cdiac].
 original xlsx: https://rieee.appstate.edu/wp-content/uploads/2024/07/nation.1751_2020.xlsx

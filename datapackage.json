@@ -1,5 +1,6 @@
 {
   "name": "co2-fossil-by-nation",
+  "upkeep": {"mode": "frozen", "snapshot": "2026-12-10"},
   "title": "National CO2 emissions from fossil fuels and cement manufacture",
   "description": "Annual CO2 emissions from fossil fuel combustion and cement manufacture for over 200 nations from 1751 to 2020, broken down by fuel type (solid, liquid, gas), cement, gas flaring, and per-capita figures. Data sourced from the Carbon Dioxide Information Analysis Center (CDIAC) at Appalachian State University.",
   "sources": [
