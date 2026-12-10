@@ -21,7 +21,7 @@
     {
       "name": "top-emitters",
       "title": "Carbon Emissions: Selected Major Emitters (1950–2020)",
-      "description": "Fossil fuel and cement carbon emissions for selected major historical emitters. Values are megatonnes of carbon; country series retain the historical labels used in the published snapshot.",
+      "description": "Fossil fuel and cement carbon emissions for selected major historical emitters. Values are megatonnes of carbon. Years without a source observation are omitted, not zero: the USSR ends in 1991 and Russia starts in 1992; Germany is West Germany to 1990 and unified Germany from 1991.",
       "resources": ["top-emitters"],
       "specType": "plot",
       "spec": {

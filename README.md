@@ -8,7 +8,7 @@ Main-table totals and fuel components are thousand metric tons of carbon (ktC), 
 
 This is a frozen snapshot of the existing data through 2020, retained on 10 December 2026. A newer CDIAC-FF release reaches 2022, but updating this snapshot requires a reviewed country crosswalk and a retention policy for changed territorial coverage.
 
-The legacy chart table includes zero-filled years when a historical country label has no observation in the main table. Those entries are not measured zero emissions; use the main table for historical coverage.
+The chart table (`data/top-emitters.csv`, built by `scripts/top_emitters.py`) has rows only for years with an observation in the main table; there are no zero-filled years. The USSR series ends in 1991 and Russia starts in 1992. Germany is one series: West Germany (Federal Republic of Germany) to 1990, unified Germany from 1991; East Germany before 1991 is not included.
 
 Data comes from the [Carbon Dioxide Information Analysis Center (CDIAC at AppState)][cdiac].
 original xlsx: https://rieee.appstate.edu/wp-content/uploads/2024/07/nation.1751_2020.xlsx

@@ -183,35 +183,6 @@ USSR,1988,1077.27
 USSR,1989,1053.35
 USSR,1990,981.87
 USSR,1991,946.5
-USSR,1992,0.0
-USSR,1993,0.0
-USSR,1994,0.0
-USSR,1995,0.0
-USSR,1996,0.0
-USSR,1997,0.0
-USSR,1998,0.0
-USSR,1999,0.0
-USSR,2000,0.0
-USSR,2001,0.0
-USSR,2002,0.0
-USSR,2003,0.0
-USSR,2004,0.0
-USSR,2005,0.0
-USSR,2006,0.0
-USSR,2007,0.0
-USSR,2008,0.0
-USSR,2009,0.0
-USSR,2010,0.0
-USSR,2011,0.0
-USSR,2012,0.0
-USSR,2013,0.0
-USSR,2014,0.0
-USSR,2015,0.0
-USSR,2016,0.0
-USSR,2017,0.0
-USSR,2018,0.0
-USSR,2019,0.0
-USSR,2020,0.0
 Japan,1950,27.99
 Japan,1951,33.7
 Japan,1952,35.6
@@ -354,48 +325,6 @@ India,2017,664.47
 India,2018,695.57
 India,2019,720.05
 India,2020,650.07
-Russia,1950,0.0
-Russia,1951,0.0
-Russia,1952,0.0
-Russia,1953,0.0
-Russia,1954,0.0
-Russia,1955,0.0
-Russia,1956,0.0
-Russia,1957,0.0
-Russia,1958,0.0
-Russia,1959,0.0
-Russia,1960,0.0
-Russia,1961,0.0
-Russia,1962,0.0
-Russia,1963,0.0
-Russia,1964,0.0
-Russia,1965,0.0
-Russia,1966,0.0
-Russia,1967,0.0
-Russia,1968,0.0
-Russia,1969,0.0
-Russia,1970,0.0
-Russia,1971,0.0
-Russia,1972,0.0
-Russia,1973,0.0
-Russia,1974,0.0
-Russia,1975,0.0
-Russia,1976,0.0
-Russia,1977,0.0
-Russia,1978,0.0
-Russia,1979,0.0
-Russia,1980,0.0
-Russia,1981,0.0
-Russia,1982,0.0
-Russia,1983,0.0
-Russia,1984,0.0
-Russia,1985,0.0
-Russia,1986,0.0
-Russia,1987,0.0
-Russia,1988,0.0
-Russia,1989,0.0
-Russia,1990,0.0
-Russia,1991,0.0
 Russia,1992,565.68
 Russia,1993,527.77
 Russia,1994,462.54
@@ -567,77 +496,77 @@ Canada,2017,164.83
 Canada,2018,166.34
 Canada,2019,167.12
 Canada,2020,150.62
-Germany (FRG),1950,94.79
-Germany (FRG),1951,108.59
-Germany (FRG),1952,115.08
-Germany (FRG),1953,112.93
-Germany (FRG),1954,119.86
-Germany (FRG),1955,132.58
-Germany (FRG),1956,142.59
-Germany (FRG),1957,143.61
-Germany (FRG),1958,136.47
-Germany (FRG),1959,135.67
-Germany (FRG),1960,148.36
-Germany (FRG),1961,150.25
-Germany (FRG),1962,159.75
-Germany (FRG),1963,174.41
-Germany (FRG),1964,178.23
-Germany (FRG),1965,177.43
-Germany (FRG),1966,174.57
-Germany (FRG),1967,172.76
-Germany (FRG),1968,184.91
-Germany (FRG),1969,199.46
-Germany (FRG),1970,203.76
-Germany (FRG),1971,205.51
-Germany (FRG),1972,207.4
-Germany (FRG),1973,218.42
-Germany (FRG),1974,212.05
-Germany (FRG),1975,195.16
-Germany (FRG),1976,217.38
-Germany (FRG),1977,204.85
-Germany (FRG),1978,211.35
-Germany (FRG),1979,220.56
-Germany (FRG),1980,214.6
-Germany (FRG),1981,200.28
-Germany (FRG),1982,191.09
-Germany (FRG),1983,190.55
-Germany (FRG),1984,193.82
-Germany (FRG),1985,192.46
-Germany (FRG),1986,192.5
-Germany (FRG),1987,188.53
-Germany (FRG),1988,189.66
-Germany (FRG),1989,186.29
-Germany (FRG),1990,190.43
-Germany (FRG),1991,0.0
-Germany (FRG),1992,0.0
-Germany (FRG),1993,0.0
-Germany (FRG),1994,0.0
-Germany (FRG),1995,0.0
-Germany (FRG),1996,0.0
-Germany (FRG),1997,0.0
-Germany (FRG),1998,0.0
-Germany (FRG),1999,0.0
-Germany (FRG),2000,0.0
-Germany (FRG),2001,0.0
-Germany (FRG),2002,0.0
-Germany (FRG),2003,0.0
-Germany (FRG),2004,0.0
-Germany (FRG),2005,0.0
-Germany (FRG),2006,0.0
-Germany (FRG),2007,0.0
-Germany (FRG),2008,0.0
-Germany (FRG),2009,0.0
-Germany (FRG),2010,0.0
-Germany (FRG),2011,0.0
-Germany (FRG),2012,0.0
-Germany (FRG),2013,0.0
-Germany (FRG),2014,0.0
-Germany (FRG),2015,0.0
-Germany (FRG),2016,0.0
-Germany (FRG),2017,0.0
-Germany (FRG),2018,0.0
-Germany (FRG),2019,0.0
-Germany (FRG),2020,0.0
+Germany (West Germany to 1990),1950,94.79
+Germany (West Germany to 1990),1951,108.59
+Germany (West Germany to 1990),1952,115.08
+Germany (West Germany to 1990),1953,112.93
+Germany (West Germany to 1990),1954,119.86
+Germany (West Germany to 1990),1955,132.58
+Germany (West Germany to 1990),1956,142.59
+Germany (West Germany to 1990),1957,143.61
+Germany (West Germany to 1990),1958,136.47
+Germany (West Germany to 1990),1959,135.67
+Germany (West Germany to 1990),1960,148.36
+Germany (West Germany to 1990),1961,150.25
+Germany (West Germany to 1990),1962,159.75
+Germany (West Germany to 1990),1963,174.41
+Germany (West Germany to 1990),1964,178.23
+Germany (West Germany to 1990),1965,177.43
+Germany (West Germany to 1990),1966,174.57
+Germany (West Germany to 1990),1967,172.76
+Germany (West Germany to 1990),1968,184.91
+Germany (West Germany to 1990),1969,199.46
+Germany (West Germany to 1990),1970,203.76
+Germany (West Germany to 1990),1971,205.51
+Germany (West Germany to 1990),1972,207.4
+Germany (West Germany to 1990),1973,218.42
+Germany (West Germany to 1990),1974,212.05
+Germany (West Germany to 1990),1975,195.16
+Germany (West Germany to 1990),1976,217.38
+Germany (West Germany to 1990),1977,204.85
+Germany (West Germany to 1990),1978,211.35
+Germany (West Germany to 1990),1979,220.56
+Germany (West Germany to 1990),1980,214.6
+Germany (West Germany to 1990),1981,200.28
+Germany (West Germany to 1990),1982,191.09
+Germany (West Germany to 1990),1983,190.55
+Germany (West Germany to 1990),1984,193.82
+Germany (West Germany to 1990),1985,192.46
+Germany (West Germany to 1990),1986,192.5
+Germany (West Germany to 1990),1987,188.53
+Germany (West Germany to 1990),1988,189.66
+Germany (West Germany to 1990),1989,186.29
+Germany (West Germany to 1990),1990,190.43
+Germany (West Germany to 1990),1991,252.66
+Germany (West Germany to 1990),1992,242.07
+Germany (West Germany to 1990),1993,238.31
+Germany (West Germany to 1990),1994,235.3
+Germany (West Germany to 1990),1995,235.36
+Germany (West Germany to 1990),1996,242.35
+Germany (West Germany to 1990),1997,234.43
+Germany (West Germany to 1990),1998,232.53
+Germany (West Germany to 1990),1999,223.72
+Germany (West Germany to 1990),2000,225.71
+Germany (West Germany to 1990),2001,232.14
+Germany (West Germany to 1990),2002,225.59
+Germany (West Germany to 1990),2003,223.6
+Germany (West Germany to 1990),2004,221.95
+Germany (West Germany to 1990),2005,216.83
+Germany (West Germany to 1990),2006,221.72
+Germany (West Germany to 1990),2007,212.38
+Germany (West Germany to 1990),2008,211.74
+Germany (West Germany to 1990),2009,195.78
+Germany (West Germany to 1990),2010,206.03
+Germany (West Germany to 1990),2011,198.15
+Germany (West Germany to 1990),2012,200.44
+Germany (West Germany to 1990),2013,205.79
+Germany (West Germany to 1990),2014,195.54
+Germany (West Germany to 1990),2015,197.41
+Germany (West Germany to 1990),2016,197.56
+Germany (West Germany to 1990),2017,195.92
+Germany (West Germany to 1990),2018,190.87
+Germany (West Germany to 1990),2019,180.73
+Germany (West Germany to 1990),2020,163.4
 France,1950,55.22
 France,1951,62.44
 France,1952,61.96
